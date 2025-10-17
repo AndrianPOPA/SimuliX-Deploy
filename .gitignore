@@ -1,0 +1,64 @@
+# Logs - NU includem în Git
+logs/
+*.log
+*.log.*
+
+# Outputs - NU includem în Git
+outputs/
+*.txt
+*.out
+
+# Păstrăm structura folderelor (dacă vrei)
+!logs/.gitkeep
+!outputs/.gitkeep
+
+# Environment files
+.env
+.env.local
+.env.production
+*.env
+
+# Docker
+.docker/
+*.pid
+docker-compose.override.yml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.Python
+build/
+dist/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup
+*.bak
+*.tmp
+backup/
+
+# Node modules (dacă adaugi frontend tooling)
+node_modules/
+package-lock.json
+
+# Coverage reports
+htmlcov/
+.coverage
+.pytest_cache/
