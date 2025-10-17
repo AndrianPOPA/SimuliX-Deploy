@@ -1,0 +1,6 @@
+[submodule "compiler"]
+	path = compiler
+	url = https://github.com/AndrianPOPA/SimulixCompiler-private.git
+[submodule "web"]
+	path = web
+	url = https://github.com/AndrianPOPA/SimulixWeb-private.git
